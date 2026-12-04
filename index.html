@@ -9,6 +9,10 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <style>
+    html {
+      scroll-padding-top: 170px;
+    }
+
     .caja1 {
       background-color: #ECDDEC;
       min-height: 150px;
@@ -19,7 +23,7 @@
       top: 0;
       left: 0;
       width: 100%;
-      z-index: 1020;
+      z-index: 1000;
     }
 
     .navbar-brand,
@@ -38,15 +42,8 @@
 
     .nav-link:hover,
     .nav-link:focus,
-    .nav-link:active,
-    .nav-link.show,
-    .navbar-nav .nav-link.show,
-    .dropdown-toggle:focus,
-    .dropdown-toggle.show,
-    .navbar-nav .dropdown-toggle.show {
+    .nav-link.show {
       color: #F48FB1;
-      outline: none;
-      box-shadow: none;
     }
 
     .dropdown-menu {
@@ -83,9 +80,10 @@
       width: 100%;
       height: 100%;
       background-image: url("images/Diseño.png");
-      background-size: cover;
+      background-size: 100% auto;
       background-repeat: no-repeat;
       background-position: center;
+      background-attachment: fixed;
       opacity: 0.35;
       z-index: -1;
     }
@@ -102,11 +100,6 @@
       margin-bottom: 15px;
     }
 
-    #seccion-investigacion,
-    #seccion-brief {
-      scroll-margin-top: 170px;
-    }
-
     .caja4 {
       background-color: #7A8BE1;
       height: 200px;
@@ -121,7 +114,8 @@
       <nav class="navbar navbar-expand w-100 px-4">
         <div class="container-fluid">
           <a class="navbar-brand d-flex align-items-center" href="#">
-            <img src="images/Logomiopng.png" alt="Logo" width="60" height="60" class="rounded-circle object-fit-cover me-3">Paula Bustos
+            <img src="images/Logomiopng.png" alt="Logo" width="60" height="60"
+              class="rounded-circle me-3">Paula Bustos
           </a>
 
           <ul class="navbar-nav gap-3">
@@ -137,9 +131,10 @@
             <li class="nav-item dropdown">
               <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Producto</a>
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">Bocetos</a></li>
-                <li><a class="dropdown-item" href="#">Sketch</a></li>
-                <li><a class="dropdown-item" href="#">Wireframes</a></li>
+                <li><a class="dropdown-item" href="#seccion-bocetos">Bocetos</a></li>
+                <li><a class="dropdown-item" href="#seccion-canon">Canon</a></li>
+                <li><a class="dropdown-item" href="#seccion-sketch">Sketch</a></li>
+                <li><a class="dropdown-item" href="#seccion-wireframes">Wireframes</a></li>
               </ul>
             </li>
             <li class="nav-item">
@@ -160,7 +155,9 @@
   <div class="row">
     <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 caja2">
       <img src="images/banner.png" class="img-fluid w-100">
-      <a href="#seccion-investigacion" class="d-block text-center my-3" style="font-family: 'Belgiano Serif'; color: #7C0080; font-size: 20px; text-decoration: none;">Ver mi trabajo ↓</a>
+      <a href="#seccion-investigacion" class="d-block text-center my-3"
+        style="font-family: 'Belgiano Serif'; color: #7C0080; font-size: 20px; text-decoration: none;">Mira mi trabajo
+        ↓</a>
     </div>
   </div>
 
@@ -173,10 +170,9 @@
 
         <div class="col-8">
           <!--ACA VA MI INVESTIGACION-->
-          <div class="marco-morado">
+          <div id="seccion-investigacion" class="marco-morado">
             <h2 class="titulo-marco">Investigación</h2>
-            <iframe id="seccion-investigacion" src="pdf/Investigación Portafolio.pdf#page=1" width="100%" height="700px"
-              title="Vista previa del documento PDF"></iframe>
+            <iframe src="pdf/Investigación Portafolio.pdf#page=1" width="100%" height="700px"></iframe>
           </div>
 
           <br>
@@ -185,10 +181,53 @@
           <br>
 
           <!--ACA VA MI BRIEF-->
-          <div class="marco-morado">
+          <div id="seccion-brief" class="marco-morado">
             <h2 class="titulo-marco">Brief</h2>
-            <iframe id="seccion-brief" src="pdf/Brief.pdf" width="100%" height="700px"
-              title="Vista previa del documento PDF"></iframe>
+            <iframe src="pdf/Brief.pdf#page=1" width="100%" height="700px"></iframe>
+          </div>
+
+          <br>
+          <br>
+          <br>
+          <br>
+
+          <!--ACA VAN MIS BOCETOS-->
+          <div id="seccion-bocetos" class="marco-morado">
+            <h2 class="titulo-marco">Bocetos</h2>
+            <iframe src="pdf/Bocetos.pdf#page=1" width="100%" height="700px"></iframe>
+          </div>
+
+          <br>
+          <br>
+          <br>
+          <br>
+
+          <!--ACA VA MI CANON-->
+          <div id="seccion-canon" class="marco-morado">
+            <h2 class="titulo-marco">Canon</h2>
+            <iframe src="pdf/Bocetos.pdf#page=1" width="100%" height="700px"></iframe>
+          </div>
+
+          <br>
+          <br>
+          <br>
+          <br>
+
+          <!--ACA VA MI SKETCH-->
+          <div id="seccion-sketch" class="marco-morado">
+            <h2 class="titulo-marco">Sketch</h2>
+            <iframe src="pdf/Sketch.pdf#page=1" width="100%" height="700px"></iframe>
+          </div>
+
+          <br>
+          <br>
+          <br>
+          <br>
+
+          <!--ACA VAN MIS WIREFRAMES-->
+          <div id="seccion-wireframes" class="marco-morado">
+            <h2 class="titulo-marco">Wireframes</h2>
+            <iframe src="pdf/Wireframes.pdf#page=1" width="100%" height="700px"></iframe>
           </div>
         </div>
 
